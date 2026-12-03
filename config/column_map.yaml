@@ -1,0 +1,68 @@
+# Canonical mapping from PRISM logical fields to actual CSV column names.
+# A value of null means the logical field is absent in the CSV and its sentence is omitted.
+
+testcases:
+  id: test_case_id
+  requirement_id: requirement_id
+  epic: epic
+  story: story
+  module: module
+  submodule: submodule
+  feature: feature
+  priority: priority
+  severity: severity
+  risk: risk
+  component: component
+  title_or_summary: acceptance_criteria  # Cap at 450 chars; worded "Acceptance criteria: {value}."
+  precondition: precondition
+  test_steps: test_steps
+  expected_result: expected_result
+  actual_result: actual_result
+  status: status
+  automation_status: automation_status
+  automation_framework: automation_framework
+  execution_frequency: execution_frequency
+  tester: tester
+  created_date: created_date
+  updated_date: updated_date
+  release: release
+  environment: environment
+  acceptance_criteria: acceptance_criteria
+
+test_execution:
+  id: execution_id
+  testcase_id: test_case_id
+  build: build_number
+  execution_date: execution_date
+  tester: tester
+  environment: environment
+  browser: browser
+  os: operating_system
+  duration: execution_time_seconds
+  status: status
+  execution_notes: execution_notes
+
+defects:
+  id: defect_id
+  linked_testcase_id: linked_test_case
+  linked_execution_id: linked_execution
+  title: title
+  description: description
+  severity: severity
+  priority: priority
+  module: module
+  status: status
+  assigned_to: assigned_to
+  reported_by: reported_by
+  created_date: created_date
+  resolved_date: resolved_date
+  reported_root_cause: root_cause
+  bug_type: bug_type
+  reproducibility: reproducibility
+  found_build: found_in_build
+  fixed_build: fixed_build
+  regression: regression
+  environment: environment
+  developer: developer
+  comments: comments
+  fix_version: fix_version

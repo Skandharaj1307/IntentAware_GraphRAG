@@ -1,0 +1,25 @@
+schema_version: "1.0"
+default: reject
+module_match: true
+global_objects:
+  - Product
+  - Tax
+approve_rows:
+  Delivery:
+    - FR-HD-005
+    - FR-INV-005
+  Payment:
+    - BR-017
+    - FR-ACC-004
+    - FR-ACC-005
+    - FR-WEB-004
+  Message:
+    - FR-COM-007
+  Activity:
+    - FR-COM-008
+  Receipt:
+    - FR-INV-005
+  Inspection:
+    - FR-MFG-006
+reject_objects:
+  - Return

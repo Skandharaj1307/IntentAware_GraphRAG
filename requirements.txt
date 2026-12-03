@@ -1,0 +1,56 @@
+# =====================================================================
+# GraphRAG for Odoo test management (LightRAG + Neo4j + Qdrant + Ollama)
+# Python 3.12 | Embeddings: local BGE, 1024 dimensions
+#
+# 1024-dim BGE options (set EMBEDDING_MODEL in .env):
+#   BAAI/bge-m3              -> 1024 dims, 8192-token input (recommended for long logs)
+#   BAAI/bge-large-en-v1.5   -> 1024 dims, 512-token input
+#
+# INSTALL ORDER
+#   1. Activate your virtual environment
+#   2. Install PyTorch FIRST with the CUDA build matching your driver
+#      (exact command at https://pytorch.org/get-started/locally/), e.g.:
+#        pip install torch --index-url https://download.pytorch.org/whl/cu124
+#      PyTorch is deliberately NOT listed below so this file cannot
+#      overwrite your CUDA build with a CPU-only one.
+#   3. pip install -r requirements-bge.txt
+#   4. After check_environment.py passes:  pip freeze > requirements.lock.txt
+# =====================================================================
+
+# ---- GraphRAG core ---------------------------------------------------
+lightrag-hku
+networkx>=3.2
+
+# ---- Graph database (Neo4j) -----------------------------------------
+neo4j>=5.20
+
+# ---- Vector database (Qdrant) ---------------------------------------
+qdrant-client>=1.9
+
+# ---- LLM + embeddings ------------------------------------------------
+ollama>=0.3
+sentence-transformers>=3.0    # loads BAAI/bge-m3 or bge-large-en-v1.5
+transformers>=4.44
+huggingface-hub>=0.24
+
+# ---- Data ingestion (CSV + failure logs) ----------------------------
+pandas>=2.2
+numpy>=1.26
+pyarrow>=15.0
+regex>=2023.12
+
+# ---- Schema, config, validation -------------------------------------
+pydantic>=2.6
+python-dotenv>=1.0
+pyyaml>=6.0
+
+# ---- Utilities -------------------------------------------------------
+tqdm>=4.66
+rich>=13.7
+psutil>=5.9
+nvidia-ml-py>=12.535
+
+# ---- Testing ---------------------------------------------------------
+pytest>=8.0
+
+pymupdf

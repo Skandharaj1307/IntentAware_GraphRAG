@@ -1,0 +1,1444 @@
+# Review draft from SRS Principal business records.
+# ambiguous_aliases lists the phrases requiring review, including canonical phrases where applicable.
+schema_version: '1.0'
+business_objects:
+- canonical_name: Access group
+  aliases:
+  - access group
+  - access groups
+  chapters:
+  - CH-21
+  source_terms_by_chapter:
+    CH-21:
+    - access group
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Activity
+  aliases:
+  - activities
+  - activity
+  chapters:
+  - CH-05
+  source_terms_by_chapter:
+    CH-05:
+    - activity
+  ambiguous: true
+  ambiguous_aliases:
+  - activities
+  - activity
+- canonical_name: Adjustment
+  aliases:
+  - adjustment
+  - adjustments
+  chapters:
+  - CH-08
+  source_terms_by_chapter:
+    CH-08:
+    - adjustment
+  ambiguous: true
+  ambiguous_aliases:
+  - adjustment
+  - adjustments
+- canonical_name: Alert
+  aliases:
+  - alert
+  - alerts
+  chapters:
+  - CH-20
+  source_terms_by_chapter:
+    CH-20:
+    - alert
+  ambiguous: true
+  ambiguous_aliases:
+  - alert
+  - alerts
+- canonical_name: Analytic account
+  aliases:
+  - analytic account
+  - analytic accounts
+  chapters:
+  - CH-14
+  source_terms_by_chapter:
+    CH-14:
+    - analytic account
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Article
+  aliases:
+  - article
+  - articles
+  chapters:
+  - CH-19
+  source_terms_by_chapter:
+    CH-19:
+    - article
+  ambiguous: true
+  ambiguous_aliases:
+  - article
+  - articles
+- canonical_name: Attachment
+  aliases:
+  - attachment
+  - attachments
+  chapters:
+  - CH-19
+  source_terms_by_chapter:
+    CH-19:
+    - attachment
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Automated action
+  aliases:
+  - automated action
+  - automated actions
+  chapters:
+  - CH-21
+  source_terms_by_chapter:
+    CH-21:
+    - automated action
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Bank statement
+  aliases:
+  - bank statement
+  - bank statements
+  chapters:
+  - CH-10
+  source_terms_by_chapter:
+    CH-10:
+    - bank statement
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: BoM
+  aliases:
+  - bill of materials
+  - bills of materials
+  - bom
+  - boms
+  chapters:
+  - CH-09
+  source_terms_by_chapter:
+    CH-09:
+    - BoM
+  ambiguous: false
+  ambiguous_aliases: []
+  glossary_definition: 'Bill of Materials: components and quantities required to manufacture a product.'
+- canonical_name: Cart
+  aliases:
+  - cart
+  - carts
+  chapters:
+  - CH-18
+  source_terms_by_chapter:
+    CH-18:
+    - cart
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Cash movement
+  aliases:
+  - cash movement
+  - cash movements
+  chapters:
+  - CH-11
+  source_terms_by_chapter:
+    CH-11:
+    - cash movement
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Change request
+  aliases:
+  - change request
+  - change requests
+  chapters:
+  - CH-21
+  source_terms_by_chapter:
+    CH-21:
+    - change request
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Chart of accounts
+  aliases:
+  - chart of accounts
+  - charts of accounts
+  chapters:
+  - CH-10
+  source_terms_by_chapter:
+    CH-10:
+    - Chart of accounts
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Component move
+  aliases:
+  - component move
+  - component moves
+  chapters:
+  - CH-09
+  source_terms_by_chapter:
+    CH-09:
+    - component move
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Configuration parameter
+  aliases:
+  - configuration parameter
+  - configuration parameters
+  chapters:
+  - CH-21
+  source_terms_by_chapter:
+    CH-21:
+    - configuration parameter
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Contact
+  aliases:
+  - contact
+  - contacts
+  chapters:
+  - CH-05
+  source_terms_by_chapter:
+    CH-05:
+    - contact
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Contract
+  aliases:
+  - contract
+  - contracts
+  chapters:
+  - CH-12
+  source_terms_by_chapter:
+    CH-12:
+    - contract
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Corrective action
+  aliases:
+  - corrective action
+  - corrective actions
+  chapters:
+  - CH-20
+  source_terms_by_chapter:
+    CH-20:
+    - corrective action
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Credit note
+  aliases:
+  - credit note
+  - credit notes
+  chapters:
+  - CH-10
+  source_terms_by_chapter:
+    CH-10:
+    - credit note
+  ambiguous: false
+  ambiguous_aliases: []
+  glossary_definition: Financial document reducing or correcting a previously issued invoice.
+- canonical_name: Custom field
+  aliases:
+  - custom field
+  - custom fields
+  chapters:
+  - CH-21
+  source_terms_by_chapter:
+    CH-21:
+    - Custom field
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Customer
+  aliases:
+  - customer
+  - customers
+  chapters:
+  - CH-06
+  - CH-11
+  - CH-13
+  - CH-14
+  - CH-16
+  - CH-17
+  - CH-18
+  source_terms_by_chapter:
+    CH-06:
+    - customer
+    CH-11:
+    - customer
+    CH-13:
+    - customer
+    CH-14:
+    - customer
+    CH-16:
+    - customer
+    CH-17:
+    - customer
+    CH-18:
+    - customer
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Damage charge
+  aliases:
+  - damage charge
+  - damage charges
+  chapters:
+  - CH-17
+  source_terms_by_chapter:
+    CH-17:
+    - damage charge
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Delivery
+  aliases:
+  - deliveries
+  - delivery
+  chapters:
+  - CH-06
+  source_terms_by_chapter:
+    CH-06:
+    - delivery
+  ambiguous: true
+  ambiguous_aliases:
+  - deliveries
+  - delivery
+- canonical_name: Department
+  aliases:
+  - department
+  - departments
+  chapters:
+  - CH-12
+  source_terms_by_chapter:
+    CH-12:
+    - department
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Deposit
+  aliases:
+  - deposit
+  - deposits
+  chapters:
+  - CH-17
+  source_terms_by_chapter:
+    CH-17:
+    - deposit
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Document
+  aliases:
+  - document
+  - documents
+  chapters:
+  - CH-19
+  source_terms_by_chapter:
+    CH-19:
+    - Document
+  ambiguous: true
+  ambiguous_aliases:
+  - document
+  - documents
+- canonical_name: Downtime event
+  aliases:
+  - downtime event
+  - downtime events
+  chapters:
+  - CH-15
+  source_terms_by_chapter:
+    CH-15:
+    - downtime event
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Employee
+  aliases:
+  - employee
+  - employees
+  chapters:
+  - CH-12
+  source_terms_by_chapter:
+    CH-12:
+    - Employee
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Equipment
+  aliases:
+  - equipment
+  chapters:
+  - CH-15
+  source_terms_by_chapter:
+    CH-15:
+    - Equipment
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Fiscal position
+  aliases:
+  - fiscal position
+  - fiscal positions
+  chapters:
+  - CH-10
+  source_terms_by_chapter:
+    CH-10:
+    - fiscal position
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Folder
+  aliases:
+  - folder
+  - folders
+  chapters:
+  - CH-19
+  source_terms_by_chapter:
+    CH-19:
+    - folder/workspace
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Inspection
+  aliases:
+  - inspection
+  - inspections
+  chapters:
+  - CH-17
+  - CH-20
+  source_terms_by_chapter:
+    CH-17:
+    - inspection
+    CH-20:
+    - inspection
+  ambiguous: true
+  ambiguous_aliases:
+  - inspection
+  - inspections
+- canonical_name: Invoice
+  aliases:
+  - invoice
+  - invoices
+  chapters:
+  - CH-06
+  - CH-10
+  - CH-16
+  source_terms_by_chapter:
+    CH-06:
+    - invoice
+    CH-10:
+    - invoice
+    CH-16:
+    - invoice
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Job
+  context_required: true
+  aliases:
+  - job
+  - jobs
+  chapters:
+  - CH-12
+  source_terms_by_chapter:
+    CH-12:
+    - job
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Journal
+  aliases:
+  - journal
+  - journals
+  chapters:
+  - CH-10
+  source_terms_by_chapter:
+    CH-10:
+    - journal
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Lead
+  aliases:
+  - lead
+  - leads
+  chapters:
+  - CH-05
+  source_terms_by_chapter:
+    CH-05:
+    - Lead
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Location
+  aliases:
+  - location
+  - locations
+  chapters:
+  - CH-08
+  source_terms_by_chapter:
+    CH-08:
+    - location
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Lot/serial
+  aliases:
+  - lot
+  - lot/serial
+  - lots
+  - lots/serials
+  - serial
+  - serials
+  chapters:
+  - CH-08
+  - CH-09
+  - CH-20
+  source_terms_by_chapter:
+    CH-08:
+    - lot/serial
+    CH-09:
+    - lot
+    CH-20:
+    - product/lot
+  ambiguous: true
+  ambiguous_aliases:
+  - lot
+  - lots
+  - serial
+  - serials
+  glossary_definition: Identifier used to trace a batch or individual item through stock and production.
+- canonical_name: Maintenance request
+  aliases:
+  - maintenance request
+  - maintenance requests
+  - request
+  - requests
+  chapters:
+  - CH-15
+  source_terms_by_chapter:
+    CH-15:
+    - request
+  ambiguous: true
+  ambiguous_aliases:
+  - request
+  - requests
+- canonical_name: Manufacturing order
+  aliases:
+  - manufacturing order
+  - manufacturing orders
+  chapters:
+  - CH-09
+  source_terms_by_chapter:
+    CH-09:
+    - manufacturing order
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Message
+  aliases:
+  - message
+  - messages
+  chapters:
+  - CH-13
+  source_terms_by_chapter:
+    CH-13:
+    - message
+  ambiguous: true
+  ambiguous_aliases:
+  - message
+  - messages
+- canonical_name: Milestone
+  aliases:
+  - milestone
+  - milestones
+  chapters:
+  - CH-14
+  source_terms_by_chapter:
+    CH-14:
+    - milestone
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Model
+  aliases:
+  - model
+  - models
+  chapters:
+  - CH-21
+  source_terms_by_chapter:
+    CH-21:
+    - model
+  ambiguous: true
+  ambiguous_aliases:
+  - model
+  - models
+- canonical_name: Nonconformance
+  aliases:
+  - nonconformance
+  - nonconformances
+  chapters:
+  - CH-20
+  source_terms_by_chapter:
+    CH-20:
+    - nonconformance
+  ambiguous: false
+  ambiguous_aliases: []
+  glossary_definition: Recorded failure to meet an approved requirement or quality criterion.
+- canonical_name: Online order
+  aliases:
+  - online order
+  - online orders
+  chapters:
+  - CH-18
+  source_terms_by_chapter:
+    CH-18:
+    - online order
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Opportunity
+  aliases:
+  - opportunities
+  - opportunity
+  chapters:
+  - CH-05
+  source_terms_by_chapter:
+    CH-05:
+    - opportunity
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Order line
+  aliases:
+  - order line
+  - order lines
+  chapters:
+  - CH-06
+  - CH-11
+  source_terms_by_chapter:
+    CH-06:
+    - order line
+    CH-11:
+    - order line
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Package
+  aliases:
+  - package
+  - packages
+  chapters:
+  - CH-08
+  source_terms_by_chapter:
+    CH-08:
+    - package
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Payment
+  aliases:
+  - payment
+  - payments
+  chapters:
+  - CH-10
+  - CH-11
+  source_terms_by_chapter:
+    CH-10:
+    - payment
+    CH-11:
+    - payment
+  ambiguous: true
+  ambiguous_aliases:
+  - payment
+  - payments
+- canonical_name: Payment term
+  aliases:
+  - payment term
+  - payment terms
+  chapters:
+  - CH-06
+  - CH-07
+  source_terms_by_chapter:
+    CH-06:
+    - payment terms
+    CH-07:
+    - payment term
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Payment transaction
+  aliases:
+  - payment transaction
+  - payment transactions
+  chapters:
+  - CH-18
+  source_terms_by_chapter:
+    CH-18:
+    - payment transaction
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Payroll batch
+  aliases:
+  - payroll batch
+  - payroll batches
+  chapters:
+  - CH-12
+  source_terms_by_chapter:
+    CH-12:
+    - payroll batch
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Payslip
+  aliases:
+  - payslip
+  - payslips
+  chapters:
+  - CH-12
+  source_terms_by_chapter:
+    CH-12:
+    - payslip
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Picking
+  aliases:
+  - picking
+  - pickings
+  chapters:
+  - CH-08
+  source_terms_by_chapter:
+    CH-08:
+    - picking
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: POS configuration
+  aliases:
+  - pos configuration
+  - pos configurations
+  chapters:
+  - CH-11
+  source_terms_by_chapter:
+    CH-11:
+    - POS configuration
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: POS order
+  aliases:
+  - order
+  - orders
+  - pos order
+  - pos orders
+  chapters:
+  - CH-11
+  source_terms_by_chapter:
+    CH-11:
+    - order
+  ambiguous: true
+  ambiguous_aliases:
+  - order
+  - orders
+- canonical_name: POS receipt
+  aliases:
+  - pos receipt
+  - pos receipts
+  - receipt
+  - receipts
+  chapters:
+  - CH-11
+  source_terms_by_chapter:
+    CH-11:
+    - receipt
+  ambiguous: true
+  ambiguous_aliases:
+  - receipt
+  - receipts
+- canonical_name: POS session
+  aliases:
+  - pos session
+  - pos sessions
+  - session
+  - sessions
+  chapters:
+  - CH-11
+  source_terms_by_chapter:
+    CH-11:
+    - session
+  ambiguous: true
+  ambiguous_aliases:
+  - session
+  - sessions
+- canonical_name: Preventive plan
+  aliases:
+  - preventive plan
+  - preventive plans
+  chapters:
+  - CH-15
+  source_terms_by_chapter:
+    CH-15:
+    - preventive plan
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Price list
+  aliases:
+  - price list
+  - price lists
+  chapters:
+  - CH-06
+  source_terms_by_chapter:
+    CH-06:
+    - price list
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Product
+  aliases:
+  - finished product
+  - finished products
+  - product
+  - products
+  chapters:
+  - CH-06
+  - CH-08
+  - CH-09
+  - CH-20
+  source_terms_by_chapter:
+    CH-06:
+    - product
+    CH-08:
+    - Product
+    CH-09:
+    - finished product
+    CH-20:
+    - product/lot
+  ambiguous: true
+  ambiguous_aliases:
+  - product
+  - products
+- canonical_name: Product category
+  aliases:
+  - categories
+  - category
+  - product categories
+  - product category
+  chapters:
+  - CH-18
+  source_terms_by_chapter:
+    CH-18:
+    - category
+  ambiguous: true
+  ambiguous_aliases:
+  - categories
+  - category
+- canonical_name: Product listing
+  aliases:
+  - product listing
+  - product listings
+  chapters:
+  - CH-18
+  source_terms_by_chapter:
+    CH-18:
+    - product listing
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Project
+  aliases:
+  - project
+  - projects
+  chapters:
+  - CH-14
+  source_terms_by_chapter:
+    CH-14:
+    - Project
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Purchase order
+  aliases:
+  - purchase order
+  - purchase orders
+  chapters:
+  - CH-07
+  source_terms_by_chapter:
+    CH-07:
+    - purchase order
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Purchase request
+  aliases:
+  - purchase request
+  - purchase requests
+  chapters:
+  - CH-07
+  source_terms_by_chapter:
+    CH-07:
+    - purchase request
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Quality plan
+  aliases:
+  - quality plan
+  - quality plans
+  chapters:
+  - CH-20
+  source_terms_by_chapter:
+    CH-20:
+    - Quality plan
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Quotation
+  aliases:
+  - quotation
+  - quotations
+  chapters:
+  - CH-06
+  source_terms_by_chapter:
+    CH-06:
+    - Quotation
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Receipt
+  aliases:
+  - receipt
+  - receipts
+  chapters:
+  - CH-07
+  source_terms_by_chapter:
+    CH-07:
+    - receipt
+  ambiguous: true
+  ambiguous_aliases:
+  - receipt
+  - receipts
+- canonical_name: Recurring line
+  aliases:
+  - recurring line
+  - recurring lines
+  chapters:
+  - CH-16
+  source_terms_by_chapter:
+    CH-16:
+    - recurring line
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Refund
+  aliases:
+  - refund
+  - refunds
+  chapters:
+  - CH-11
+  source_terms_by_chapter:
+    CH-11:
+    - refund
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Release
+  aliases:
+  - release
+  - releases
+  chapters:
+  - CH-21
+  source_terms_by_chapter:
+    CH-21:
+    - release
+  ambiguous: true
+  ambiguous_aliases:
+  - release
+  - releases
+- canonical_name: Rental order
+  aliases:
+  - rental order
+  - rental orders
+  chapters:
+  - CH-17
+  source_terms_by_chapter:
+    CH-17:
+    - rental order
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Rental product
+  aliases:
+  - rental product
+  - rental products
+  chapters:
+  - CH-17
+  source_terms_by_chapter:
+    CH-17:
+    - Rental product
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Reorder rule
+  aliases:
+  - reorder rule
+  - reorder rules
+  chapters:
+  - CH-08
+  source_terms_by_chapter:
+    CH-08:
+    - reorder rule
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Return
+  aliases:
+  - return
+  - returns
+  chapters:
+  - CH-17
+  source_terms_by_chapter:
+    CH-17:
+    - return
+  ambiguous: true
+  ambiguous_aliases:
+  - return
+  - returns
+- canonical_name: Revision
+  aliases:
+  - revision
+  - revisions
+  chapters:
+  - CH-19
+  source_terms_by_chapter:
+    CH-19:
+    - revision
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Route
+  aliases:
+  - route
+  - routes
+  chapters:
+  - CH-08
+  source_terms_by_chapter:
+    CH-08:
+    - route
+  ambiguous: true
+  ambiguous_aliases:
+  - route
+  - routes
+- canonical_name: Routing
+  aliases:
+  - routing
+  - routings
+  chapters:
+  - CH-09
+  source_terms_by_chapter:
+    CH-09:
+    - routing
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Salary structure
+  aliases:
+  - salary structure
+  - salary structures
+  chapters:
+  - CH-12
+  source_terms_by_chapter:
+    CH-12:
+    - salary structure
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Sales order
+  aliases:
+  - sales order
+  - sales orders
+  chapters:
+  - CH-06
+  source_terms_by_chapter:
+    CH-06:
+    - sales order
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Scrap
+  aliases:
+  - scrap
+  chapters:
+  - CH-09
+  source_terms_by_chapter:
+    CH-09:
+    - scrap
+  ambiguous: true
+  ambiguous_aliases:
+  - scrap
+- canonical_name: Spare part
+  aliases:
+  - spare part
+  - spare parts
+  chapters:
+  - CH-15
+  source_terms_by_chapter:
+    CH-15:
+    - spare part
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Stock move
+  aliases:
+  - stock move
+  - stock moves
+  chapters:
+  - CH-08
+  source_terms_by_chapter:
+    CH-08:
+    - stock move
+  ambiguous: false
+  ambiguous_aliases: []
+  glossary_definition: Record representing quantity movement between stock locations or related stock operation.
+- canonical_name: Subscription
+  aliases:
+  - subscription
+  - subscriptions
+  chapters:
+  - CH-16
+  source_terms_by_chapter:
+    CH-16:
+    - Subscription
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Subscription plan
+  aliases:
+  - plan
+  - plans
+  - subscription plan
+  - subscription plans
+  chapters:
+  - CH-16
+  source_terms_by_chapter:
+    CH-16:
+    - plan
+  ambiguous: true
+  ambiguous_aliases:
+  - plan
+  - plans
+- canonical_name: Supplier
+  aliases:
+  - supplier
+  - suppliers
+  chapters:
+  - CH-07
+  source_terms_by_chapter:
+    CH-07:
+    - Supplier
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Supplier bill
+  aliases:
+  - bill
+  - bills
+  - supplier bill
+  - supplier bills
+  chapters:
+  - CH-07
+  - CH-10
+  source_terms_by_chapter:
+    CH-07:
+    - supplier bill
+    CH-10:
+    - bill
+  ambiguous: true
+  ambiguous_aliases:
+  - bill
+  - bills
+- canonical_name: Supplier quotation
+  aliases:
+  - supplier quotation
+  - supplier quotations
+  chapters:
+  - CH-07
+  source_terms_by_chapter:
+    CH-07:
+    - supplier quotation
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Tag
+  aliases:
+  - tag
+  - tags
+  chapters:
+  - CH-19
+  source_terms_by_chapter:
+    CH-19:
+    - tag
+  ambiguous: true
+  ambiguous_aliases:
+  - tag
+  - tags
+- canonical_name: Task
+  aliases:
+  - task
+  - tasks
+  chapters:
+  - CH-14
+  source_terms_by_chapter:
+    CH-14:
+    - task
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Tax
+  aliases:
+  - tax
+  - taxes
+  chapters:
+  - CH-06
+  - CH-10
+  source_terms_by_chapter:
+    CH-06:
+    - tax
+    CH-10:
+    - tax
+  ambiguous: true
+  ambiguous_aliases:
+  - tax
+  - taxes
+- canonical_name: Team
+  aliases:
+  - team
+  - teams
+  chapters:
+  - CH-05
+  - CH-13
+  source_terms_by_chapter:
+    CH-05:
+    - team
+    CH-13:
+    - team
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Ticket
+  aliases:
+  - ticket
+  - tickets
+  chapters:
+  - CH-13
+  source_terms_by_chapter:
+    CH-13:
+    - Ticket
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Ticket category
+  aliases:
+  - categories
+  - category
+  - ticket categories
+  - ticket category
+  chapters:
+  - CH-13
+  source_terms_by_chapter:
+    CH-13:
+    - category
+  ambiguous: true
+  ambiguous_aliases:
+  - categories
+  - category
+- canonical_name: Timesheet
+  aliases:
+  - timesheet
+  - timesheets
+  chapters:
+  - CH-14
+  source_terms_by_chapter:
+    CH-14:
+    - timesheet
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: View
+  aliases:
+  - view
+  - views
+  chapters:
+  - CH-21
+  source_terms_by_chapter:
+    CH-21:
+    - view
+  ambiguous: true
+  ambiguous_aliases:
+  - view
+  - views
+- canonical_name: Warehouse
+  aliases:
+  - warehouse
+  - warehouses
+  chapters:
+  - CH-08
+  source_terms_by_chapter:
+    CH-08:
+    - warehouse
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Website
+  aliases:
+  - website
+  - websites
+  chapters:
+  - CH-18
+  source_terms_by_chapter:
+    CH-18:
+    - Website
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Website menu
+  aliases:
+  - menu
+  - menus
+  - website menu
+  - website menus
+  chapters:
+  - CH-18
+  source_terms_by_chapter:
+    CH-18:
+    - menu
+  ambiguous: true
+  ambiguous_aliases:
+  - menu
+  - menus
+- canonical_name: Website page
+  aliases:
+  - page
+  - pages
+  - website page
+  - website pages
+  chapters:
+  - CH-18
+  source_terms_by_chapter:
+    CH-18:
+    - page
+  ambiguous: true
+  ambiguous_aliases:
+  - page
+  - pages
+- canonical_name: Work center
+  aliases:
+  - work center
+  - work centers
+  chapters:
+  - CH-09
+  - CH-15
+  source_terms_by_chapter:
+    CH-09:
+    - work center
+    CH-15:
+    - work center
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Work order
+  aliases:
+  - work order
+  - work orders
+  chapters:
+  - CH-09
+  source_terms_by_chapter:
+    CH-09:
+    - work order
+  ambiguous: false
+  ambiguous_aliases: []
+- canonical_name: Workspace
+  aliases:
+  - workspace
+  - workspaces
+  chapters:
+  - CH-19
+  source_terms_by_chapter:
+    CH-19:
+    - folder/workspace
+  ambiguous: false
+  ambiguous_aliases: []
+excluded_items:
+- item: assignee
+  chapters:
+  - CH-13
+  - CH-14
+  reason: Person or role referenced by another record.
+- item: cancellation reason
+  chapters:
+  - CH-16
+  reason: Reason field on a cancelled subscription.
+- item: dependency
+  chapters:
+  - CH-14
+  reason: Relationship between project tasks.
+- item: disposition
+  chapters:
+  - CH-20
+  reason: Outcome field on a quality record.
+- item: expected revenue
+  chapters:
+  - CH-05
+  reason: Attribution or assessment field on a lead or opportunity.
+- item: linked record
+  chapters:
+  - CH-19
+  reason: Reference to another record.
+- item: lost reason
+  chapters:
+  - CH-05
+  reason: Attribution or assessment field on a lead or opportunity.
+- item: manager
+  chapters:
+  - CH-12
+  reason: Person or role referenced by another record.
+- item: operation
+  chapters:
+  - CH-20
+  reason: Reference to another record.
+- item: owner
+  chapters:
+  - CH-19
+  reason: Person or role referenced by another record.
+- item: payment state
+  chapters:
+  - CH-16
+  reason: Workflow stage or state field on the parent record.
+- item: pickup
+  chapters:
+  - CH-17
+  reason: Lifecycle event without a distinct record in the chapter list.
+- item: priority
+  chapters:
+  - CH-13
+  reason: Ticket classification, priority, or service target.
+- item: probability
+  chapters:
+  - CH-05
+  reason: Attribution or assessment field on a lead or opportunity.
+- item: publication state
+  chapters:
+  - CH-19
+  reason: Workflow stage or state field on the parent record.
+- item: quotation reference
+  chapters:
+  - CH-05
+  reason: Reference to another record.
+- item: related record
+  chapters:
+  - CH-13
+  reason: Reference to another record.
+- item: renewal
+  chapters:
+  - CH-16
+  reason: Lifecycle event without a distinct record in the chapter list.
+- item: request type
+  chapters:
+  - CH-15
+  reason: Classification field on a maintenance request.
+- item: requester
+  chapters:
+  - CH-13
+  reason: Person or role referenced by another record.
+- item: reservation period
+  chapters:
+  - CH-17
+  reason: Date or period fields on the parent record.
+- item: SLA target
+  chapters:
+  - CH-13
+  reason: Ticket classification, priority, or service target.
+- item: source
+  chapters:
+  - CH-05
+  reason: Attribution or assessment field on a lead or opportunity.
+- item: stage
+  chapters:
+  - CH-14
+  reason: Workflow stage or state field on the parent record.
+- item: start/end date
+  chapters:
+  - CH-16
+  reason: Date or period fields on the parent record.
+- item: technician
+  chapters:
+  - CH-15
+  reason: Person or role referenced by another record.
+- item: work inputs
+  chapters:
+  - CH-12
+  reason: Collective label without a specific record identity.
+generic_aliases:
+  ambiguous: true
+  aliases:
+  - document
+  - documents
+  - order
+  - orders
+  - payment
+  - payments
+  - product
+  - products
+  - record
+  - records
+  - request
+  - requests
+  - route
+  - routes
+  - stage
+  - stages

@@ -1,0 +1,46 @@
+# PRISM Phase 3 — SRS Requirement to Module Mapping (R4)
+# Every non-null module value resolves to entity_name "Module <module>" in processed/entities.jsonl.
+# Wait for explicit user confirmation before using in Stage 2+ scripts.
+
+schema_version: "1.0"
+
+# Family-level mappings for single-module FR families and unmapped categories.
+# Families requiring per-requirement overrides (WEB, DOC) have family_default: null
+# and must resolve through requirement_overrides below.
+families:
+  COM: null
+  CRM: CRM
+  SAL: Sales
+  PUR: Purchase
+  INV: Inventory
+  MFG: Manufacturing
+  ACC: Accounting
+  POS: POS
+  HR: HR
+  PAY: Payroll
+  HD: Helpdesk
+  PRJ: Project
+  MNT: Maintenance
+  SUB: Subscriptions
+  RNT: Rental
+  WEB: null  # Per-requirement overrides required (Website vs eCommerce)
+  DOC: null  # Per-requirement overrides required (Documents vs Knowledge)
+  QLT: Quality
+  STD: Studio
+  NFR: null
+  BR: null
+
+# Per-requirement overrides for combined chapters ("Website and eCommerce", "Documents and Knowledge").
+requirement_overrides:
+  FR-WEB-001: Website
+  FR-WEB-002: eCommerce
+  FR-WEB-003: eCommerce
+  FR-WEB-004: eCommerce
+  FR-WEB-005: eCommerce
+  FR-WEB-006: Website
+  FR-DOC-001: Documents
+  FR-DOC-002: Documents
+  FR-DOC-003: Documents
+  FR-DOC-004: Knowledge
+  FR-DOC-005: Knowledge
+  FR-DOC-006: Documents

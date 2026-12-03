@@ -1,0 +1,17 @@
+# PRISM question answering
+
+With the existing uv environment, run `uv run python main.py` and enter a question. `/help` lists the commands, `/status` checks the workspaces and configured Ollama model, and `/exit` closes the session.
+
+The default retrieval mode is `mix`. Use `/naive`, `/local`, `/global`, `/hybrid`, or `/mix` to switch modes for the session. `/context` and `/prompt` display the native retrieval context or generation prompt. `/answer` restores answer generation. Graph-based inspection still uses remote Ollama for keyword extraction.
+
+The query settings in `.env` are `QUERY_MODE`, `TOP_K`, `CHUNK_TOP_K`, `MAX_ENTITY_TOKENS`, `MAX_RELATION_TOKENS`, and `MAX_TOTAL_TOKENS`. The defaults are `mix`, `20`, `10`, `2000`, `3000`, and `8000` respectively. Reranking is disabled. Both workspaces share the local BGE-M3 model and use the configured `OLLAMA_HOST` and `OLLAMA_MODEL` for native LightRAG LLM calls.
+
+PRISM queries `prism_qa` first. If LightRAG reports `no_results` or returns no chunks with source text, PRISM tries the configured screenshot workspace. The screenshot pass uses native `naive` mode because that workspace contains OCR chunks and its graph indexes are empty. This also skips a second keyword extraction. A retrieved chunk may be irrelevant or incomplete, and its presence can keep a query on the primary workspace. Connection errors surface as query errors without querying screenshots.
+
+The planner normalizes `BUG`, `TC`, `EXEC`, `REQ`, `B`, `FR`, `NFR`, and `BR` identifiers. Rules handle explicit property lookups, relationship traces, and supported counts and lists. A property lookup uses zero graph hops and reads its source record from LightRAG’s KV store. A relationship trace follows the shortest matching ontology path, up to `GRAPH_MAX_DEPTH` in `.env` (default 3, maximum 4). For supported aggregation scopes, Neo4j evaluates the validated path without sampling. Counts and lists render directly from the exact result.
+
+Open-ended questions without identifiers usually use native LightRAG. For ambiguous or analytical identifier queries, the configured Ollama model can propose a plan. PRISM validates its fields against the ontology and falls back to bounded combined retrieval if planning fails. Combined retrieval uses the selected LightRAG mode and prioritizes the verified graph evidence. If a requested exact property or path is missing, PRISM checks semantic evidence and then OCR for records tied to the requested identifiers. Infrastructure errors surface without OCR fallback.
+
+`/context` and `/data` show the plan, route, graph depth and paths, retrieval counts, fallback status, and stage timings. Exact evidence remains available to inspection commands when remote semantic retrieval fails. Open-ended graph expansion and model input remain bounded. Exact aggregations cover supported scopes and shortest ontology paths. Questions with additional filters may require semantic retrieval.
+
+Clear similarity and defect-comparison requests use a rule-based plan. Similarity search enriches the native LightRAG query with available seed descriptions, reported causes, and attributes. Defect candidates can contribute evidence without a graph path to the seed. The answer prompt asks the model to distinguish documented similarities and source-reported causes from any unverified shared cause. Query logs and inspection output show semantic counts before filtering, after filtering, and after fusion, with reason counts for discarded records.

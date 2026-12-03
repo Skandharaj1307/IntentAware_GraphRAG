@@ -1,0 +1,44 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# LightRAG storage
+rag_storage/
+
+# Datasets and generated artifacts
+dataset/
+processed/
+backups/
+gold_set*.xlsx
+
+# Evaluation outputs
+evaluation/results/
+
+# Internal project documents
+PRISM_SPEC.md
+PRISM_PHASE3.md
+srs_object_link_review.txt
+
+# Models
+models/
+*.pth
+*.pt
+*.safetensors
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/

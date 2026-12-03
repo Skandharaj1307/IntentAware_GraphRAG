@@ -1,0 +1,209 @@
+# Review draft. Process text is from SRS Section 3. NFR and BR cover all items of those kinds.
+schema_version: '1.0'
+traceability_source:
+  section: '30.1'
+  page_numbers:
+  - 57
+processes:
+- name: Lead-to-cash
+  section: '3.1'
+  page_numbers:
+  - 10
+  text: Capture and qualify a prospect, manage an opportunity, prepare a quotation, obtain approval, confirm the order, fulfill goods/services, issue the invoice, register payment, and reconcile the account. Customer, order, delivery, invoice, and payment references remain connected.
+- name: Procure-to-pay
+  section: '3.2'
+  page_numbers:
+  - 11
+  text: Prepare a purchase request/order, obtain approval, dispatch to supplier, receive goods/services, record discrepancies, validate the supplier bill, register payment, and reconcile payables. Receipt and bill quantities are compared under the approved matching policy.
+- name: Inventory movement
+  section: '3.3'
+  page_numbers:
+  - 11
+  text: Receive, inspect, put away, reserve, pick, pack, ship, transfer, count, adjust, or return stock. Each movement records product, quantity, unit, source, destination, date, responsible user, and linked document as applicable.
+- name: Plan-to-produce
+  section: '3.4'
+  page_numbers:
+  - 11
+  text: Maintain bills of materials and routing data, plan production, check component availability, release a manufacturing order, consume components, record operations and quality checks, produce finished goods, and close with traceable quantities and variances.
+- name: Record-to-report
+  section: '3.5'
+  page_numbers:
+  - 11
+  text: Capture financial events in journals, post invoices and payments, reconcile open items, review financial statements, manage period controls, and close accounting periods under authorized supervision.
+- name: Hire-to-pay
+  section: '3.6'
+  page_numbers:
+  - 11
+  text: Maintain employee and employment records, process approved time/work inputs where enabled, prepare payslips, review payroll totals, confirm payroll, and record resulting accounting entries.
+- name: Case-to-resolution
+  section: '3.7'
+  page_numbers:
+  - 11
+  text: Register a support request, categorize and assign it, assess priority and service target, communicate with the requester, link relevant records, document resolution, and close or reopen with history preserved.
+- name: Plan-to-maintain
+  section: '3.8'
+  page_numbers:
+  - 11
+  text: Register equipment and maintenance plans, create preventive or corrective requests, assign technicians, record work and parts, verify completion, and preserve equipment history and downtime.
+- name: Recurring service and rental
+  section: '3.9'
+  page_numbers:
+  - 11
+  text: Create a subscription or rental agreement, define dates and commercial terms, manage renewals or returns, calculate charges using approved rules, invoice the customer, and handle changes, cancellation, overdue items, and disputes.
+- name: Publish and manage content
+  section: '3.10'
+  page_numbers:
+  - 11
+  text: Create website/eCommerce content, maintain product and availability information, manage documents and knowledge articles, control publication state, and preserve access restrictions and revision history.
+module_process_mappings:
+- module: CRM
+  process: Lead-to-cash
+  basis: stated
+  table_30_1:
+    row: 2
+    requirement_family: CRM / Sales
+    primary_process: Lead-to-cash
+    verification_evidence: Qualification, quotation approval, fulfillment, invoicing
+- module: Sales
+  process: Lead-to-cash
+  basis: stated
+  table_30_1:
+    row: 2
+    requirement_family: CRM / Sales
+    primary_process: Lead-to-cash
+    verification_evidence: Qualification, quotation approval, fulfillment, invoicing
+- module: Purchase
+  process: Procure-to-pay
+  basis: interpreted
+  table_30_1:
+    row: 3
+    requirement_family: Purchase / Inventory
+    primary_process: Procure-to-pay and stock
+    verification_evidence: Approval, receipt match, transfer, stock reconciliation
+- module: Inventory
+  process: Procure-to-pay
+  basis: interpreted
+  table_30_1:
+    row: 3
+    requirement_family: Purchase / Inventory
+    primary_process: Procure-to-pay and stock
+    verification_evidence: Approval, receipt match, transfer, stock reconciliation
+- module: Inventory
+  process: Inventory movement
+  basis: interpreted
+  table_30_1:
+    row: 3
+    requirement_family: Purchase / Inventory
+    primary_process: Procure-to-pay and stock
+    verification_evidence: Approval, receipt match, transfer, stock reconciliation
+- module: Manufacturing
+  process: Plan-to-produce
+  basis: stated
+  table_30_1:
+    row: 4
+    requirement_family: Manufacturing / Quality
+    primary_process: Plan-to-produce
+    verification_evidence: BoM, consumption, quality gate, production close
+- module: Quality
+  process: Plan-to-produce
+  basis: stated
+  table_30_1:
+    row: 4
+    requirement_family: Manufacturing / Quality
+    primary_process: Plan-to-produce
+    verification_evidence: BoM, consumption, quality gate, production close
+- module: Accounting
+  process: Record-to-report
+  basis: stated
+  table_30_1:
+    row: 5
+    requirement_family: Accounting
+    primary_process: Record-to-report
+    verification_evidence: Posting, payment, reconciliation, period lock, reports
+- module: HR
+  process: Hire-to-pay
+  basis: stated
+  table_30_1:
+    row: 6
+    requirement_family: HR / Payroll
+    primary_process: Hire-to-pay
+    verification_evidence: Restricted access, contracts, payroll and accounting
+- module: Payroll
+  process: Hire-to-pay
+  basis: stated
+  table_30_1:
+    row: 6
+    requirement_family: HR / Payroll
+    primary_process: Hire-to-pay
+    verification_evidence: Restricted access, contracts, payroll and accounting
+- module: Helpdesk
+  process: Case-to-resolution
+  basis: interpreted
+  table_30_1:
+    row: 7
+    requirement_family: Helpdesk / Project / Maintenance
+    primary_process: Service delivery
+    verification_evidence: Assignment, due dates, history, reporting
+- module: Maintenance
+  process: Plan-to-maintain
+  basis: interpreted
+  table_30_1:
+    row: 7
+    requirement_family: Helpdesk / Project / Maintenance
+    primary_process: Service delivery
+    verification_evidence: Assignment, due dates, history, reporting
+- module: Subscriptions
+  process: Recurring service and rental
+  basis: stated
+  table_30_1:
+    row: 8
+    requirement_family: Subscriptions / Rental
+    primary_process: Recurring service
+    verification_evidence: Renewal, billing, reservation, return, charges
+- module: Rental
+  process: Recurring service and rental
+  basis: stated
+  table_30_1:
+    row: 8
+    requirement_family: Subscriptions / Rental
+    primary_process: Recurring service
+    verification_evidence: Renewal, billing, reservation, return, charges
+- module: Website
+  process: Publish and manage content
+  basis: interpreted
+  table_30_1:
+    row: 9
+    requirement_family: Website / Documents / Studio
+    primary_process: Content and administration
+    verification_evidence: Publication, permissions, customization approval
+- module: eCommerce
+  process: Publish and manage content
+  basis: interpreted
+  table_30_1:
+    row: 9
+    requirement_family: Website / Documents / Studio
+    primary_process: Content and administration
+    verification_evidence: Publication, permissions, customization approval
+- module: Documents
+  process: Publish and manage content
+  basis: interpreted
+  table_30_1:
+    row: 9
+    requirement_family: Website / Documents / Studio
+    primary_process: Content and administration
+    verification_evidence: Publication, permissions, customization approval
+- module: Knowledge
+  process: Publish and manage content
+  basis: interpreted
+  table_30_1:
+    row: 9
+    requirement_family: Website / Documents / Studio
+    primary_process: Content and administration
+    verification_evidence: Publication, permissions, customization approval
+not_stated:
+- POS
+- Project
+- Studio
+- FR-COM
+- NFR
+- BR
