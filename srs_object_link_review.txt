@@ -1,0 +1,291 @@
+PRISM Stage 4 ? SRS object-link policy review
+Policy SHA-256: 3b1fd78941148b42abdc6b4b759a21e8dfc4b1af4474e04d491b9b5dad38ffb5
+Entities: {'Requirement': 155, 'BusinessProcess': 10, 'BusinessObject': 75}
+Relationships: {'PARTICIPATES_IN': 18, 'BELONGS_TO': 100, 'SUPPORTS': 90, 'INVOLVES': 226}
+FR object coverage: 80.87%
+Object supernodes (>25% of FRs): none
+
+Policy applied to original 163 pending requirement/object pairs:
+  approved_row: 5
+  default_reject: 70
+  global_object: 28
+  module_match: 47
+  rejected_object: 8
+  suppressed_contained_phrase: 5
+  Total accepted: 80; rejected/suppressed: 83
+
+Policy applied to the current pending match set:
+  approved_row: 5
+  context_reject: 2
+  default_reject: 70
+  global_object: 28
+  module_match: 47
+  rejected_object: 8
+  Total accepted: 80; rejected: 80
+
+Previously direct pairs no longer linked:
+  FR-ACC-002 | Supplier | 'supplier' | suppressed_contained_phrase
+  FR-PUR-005 | Supplier | 'Supplier' | suppressed_contained_phrase
+  NFR-002 | Job | 'jobs' | context_reject
+  NFR-014 | Job | 'job' | context_reject
+
+Current pending pairs that were not previously pending:
+  NFR-002 | Job | 'jobs' | context_reject
+  NFR-014 | Job | 'job' | context_reject
+
+ALL accepted pending rows (grouped by business object):
+  Activity
+    FR-CRM-003 | Activity | 'activity' | module_match
+    FR-CRM-004 | Activity | 'Activities' | module_match
+  Adjustment
+    FR-INV-006 | Adjustment | 'adjustments' | module_match
+  Alert
+    FR-QLT-003 | Alert | 'alert' | module_match
+    FR-QLT-005 | Alert | 'alerts' | module_match
+  Article
+    FR-DOC-004 | Article | 'articles' | module_match
+    FR-DOC-005 | Article | 'articles' | module_match
+  Delivery
+    FR-HD-005 | Delivery | 'delivery' | approved_row
+    FR-INV-005 | Delivery | 'Delivery' | approved_row
+    FR-SAL-001 | Delivery | 'delivery' | module_match
+    FR-SAL-004 | Delivery | 'delivery' | module_match
+    FR-SAL-005 | Delivery | 'Delivery' | module_match
+  Document
+    FR-DOC-001 | Document | 'documents' | module_match
+    FR-DOC-002 | Document | 'Documents' | module_match
+  Inspection
+    FR-QLT-002 | Inspection | 'Inspection' | module_match
+    FR-QLT-005 | Inspection | 'inspections' | module_match
+    FR-QLT-006 | Inspection | 'inspection' | module_match
+    FR-RNT-004 | Inspection | 'inspection' | module_match
+  Lot/serial
+    FR-QLT-002 | Lot/serial | 'lot' | module_match
+    FR-QLT-006 | Lot/serial | 'lot' | module_match
+  Maintenance request
+    FR-MNT-002 | Maintenance request | 'request' | module_match
+    FR-MNT-004 | Maintenance request | 'requests' | module_match
+    FR-MNT-006 | Maintenance request | 'requests' | module_match
+  Message
+    FR-HD-004 | Message | 'messages' | module_match
+  POS order
+    FR-POS-002 | POS order | 'Order' | module_match
+    FR-POS-003 | POS order | 'order' | module_match
+  POS receipt
+    FR-POS-003 | POS receipt | 'receipt' | module_match
+    FR-POS-004 | POS receipt | 'receipts' | module_match
+  POS session
+    FR-POS-001 | POS session | 'Sessions' | module_match
+    FR-POS-005 | POS session | 'Session' | module_match
+    FR-POS-006 | POS session | 'session' | module_match
+  Payment
+    BR-017 | Payment | 'payments' | approved_row
+    FR-ACC-004 | Payment | 'Payments' | approved_row
+    FR-ACC-005 | Payment | 'payment' | approved_row
+    FR-POS-003 | Payment | 'payments' | module_match
+    FR-POS-005 | Payment | 'payment' | module_match
+    FR-POS-006 | Payment | 'payments' | module_match
+  Product
+    FR-HD-005 | Product | 'product' | global_object
+    FR-INV-001 | Product | 'Product' | global_object
+    FR-INV-002 | Product | 'products' | global_object
+    FR-MFG-002 | Product | 'product' | global_object
+    FR-POS-002 | Product | 'products' | global_object
+    FR-POS-006 | Product | 'product' | global_object
+    FR-PUR-002 | Product | 'product' | global_object
+    FR-QLT-001 | Product | 'product' | global_object
+    FR-QLT-002 | Product | 'product' | global_object
+    FR-QLT-006 | Product | 'product' | global_object
+    FR-SAL-001 | Product | 'product' | global_object
+    FR-SAL-005 | Product | 'product' | global_object
+    FR-WEB-002 | Product | 'products' | global_object
+    FR-WEB-003 | Product | 'products' | global_object
+    NFR-003 | Product | 'products' | global_object
+  Receipt
+    FR-PUR-002 | Receipt | 'receipt' | module_match
+    FR-PUR-004 | Receipt | 'receipts' | module_match
+    FR-PUR-005 | Receipt | 'receipts' | module_match
+    FR-PUR-006 | Receipt | 'receipts' | module_match
+  Release
+    FR-STD-004 | Release | 'release' | module_match
+  Route
+    FR-INV-001 | Route | 'routes' | module_match
+  Scrap
+    FR-MFG-005 | Scrap | 'scrap' | module_match
+  Subscription plan
+    FR-SUB-001 | Subscription plan | 'plan' | module_match
+    FR-SUB-004 | Subscription plan | 'Plan' | module_match
+  Supplier bill
+    FR-ACC-004 | Supplier bill | 'bills' | module_match
+    FR-PUR-006 | Supplier bill | 'bills' | module_match
+  Tag
+    FR-DOC-001 | Tag | 'tags' | module_match
+  Tax
+    BR-007 | Tax | 'tax' | global_object
+    BR-009 | Tax | 'Tax' | global_object
+    BR-020 | Tax | 'tax' | global_object
+    FR-ACC-001 | Tax | 'taxes' | global_object
+    FR-ACC-002 | Tax | 'taxes' | global_object
+    FR-ACC-006 | Tax | 'Tax' | global_object
+    FR-POS-002 | Tax | 'taxes' | global_object
+    FR-PUR-001 | Tax | 'tax' | global_object
+    FR-PUR-002 | Tax | 'taxes' | global_object
+    FR-SAL-001 | Tax | 'taxes' | global_object
+    FR-SAL-002 | Tax | 'taxes' | global_object
+    FR-WEB-003 | Tax | 'tax' | global_object
+    NFR-015 | Tax | 'tax' | global_object
+  Ticket category
+    FR-HD-001 | Ticket category | 'category' | module_match
+  View
+    FR-STD-002 | View | 'views' | module_match
+  Website page
+    FR-WEB-001 | Website page | 'pages' | module_match
+
+ALL current Product rows (direct and pending):
+  FR-HD-005 | Product | 'product' | global_object
+  FR-INV-001 | Product | 'Product' | global_object
+  FR-INV-002 | Product | 'products' | global_object
+  FR-MFG-001 | Product | 'finished product' | direct
+  FR-MFG-002 | Product | 'product' | global_object
+  FR-POS-002 | Product | 'products' | global_object
+  FR-POS-006 | Product | 'product' | global_object
+  FR-PUR-002 | Product | 'product' | global_object
+  FR-QLT-001 | Product | 'product' | global_object
+  FR-QLT-002 | Product | 'product' | global_object
+  FR-QLT-006 | Product | 'product' | global_object
+  FR-SAL-001 | Product | 'product' | global_object
+  FR-SAL-005 | Product | 'product' | global_object
+  FR-WEB-002 | Product | 'products' | global_object
+  FR-WEB-003 | Product | 'products' | global_object
+  NFR-003 | Product | 'products' | global_object
+
+ALL current Tax rows (direct and pending):
+  BR-007 | Tax | 'tax' | global_object
+  BR-009 | Tax | 'Tax' | global_object
+  BR-020 | Tax | 'tax' | global_object
+  FR-ACC-001 | Tax | 'taxes' | global_object
+  FR-ACC-002 | Tax | 'taxes' | global_object
+  FR-ACC-006 | Tax | 'Tax' | global_object
+  FR-POS-002 | Tax | 'taxes' | global_object
+  FR-PUR-001 | Tax | 'tax' | global_object
+  FR-PUR-002 | Tax | 'taxes' | global_object
+  FR-SAL-001 | Tax | 'taxes' | global_object
+  FR-SAL-002 | Tax | 'taxes' | global_object
+  FR-WEB-003 | Tax | 'tax' | global_object
+  NFR-015 | Tax | 'tax' | global_object
+
+ALL accepted INVOLVES edges grouped by object and alias (up to three verbatim quotes per group):
+  Customer | customer | count 13 | direct 13 | policy 0 | FR-ACC-002 'Customer'; FR-HD-004 'customer'; FR-HD-005 'customer'
+  Product | product | count 10 | direct 0 | policy 10 | FR-HD-005 'product'; FR-INV-001 'Product'; FR-MFG-002 'product'
+  Attachment | attachments | count 8 | direct 8 | policy 0 | FR-COM-007 'attachments'; FR-HD-004 'attachments'; FR-HR-003 'attachments'
+  Tax | tax | count 7 | direct 0 | policy 7 | BR-007 'tax'; BR-009 'Tax'; BR-020 'tax'
+  Tax | taxes | count 6 | direct 0 | policy 6 | FR-ACC-001 'taxes'; FR-ACC-002 'taxes'; FR-POS-002 'taxes'
+  Delivery | delivery | count 5 | direct 0 | policy 5 | FR-HD-005 'delivery'; FR-INV-005 'Delivery'; FR-SAL-001 'delivery'
+  Employee | employee | count 5 | direct 5 | policy 0 | BR-010 'employee'; FR-HR-001 'Employee'; FR-HR-003 'Employee'
+  Invoice | invoices | count 5 | direct 5 | policy 0 | BR-017 'invoices'; FR-ACC-002 'invoices'; FR-ACC-004 'invoices'
+  Product | products | count 5 | direct 0 | policy 5 | FR-INV-002 'products'; FR-POS-002 'products'; FR-WEB-002 'products'
+  Ticket | tickets | count 5 | direct 5 | policy 0 | FR-DOC-005 'tickets'; FR-HD-002 'tickets'; FR-HD-003 'tickets'
+  Equipment | equipment | count 4 | direct 4 | policy 0 | FR-MNT-001 'Equipment'; FR-MNT-002 'equipment'; FR-MNT-004 'Equipment'
+  Payment | payments | count 4 | direct 0 | policy 4 | BR-017 'payments'; FR-ACC-004 'Payments'; FR-POS-003 'payments'
+  Supplier | supplier | count 4 | direct 4 | policy 0 | FR-MNT-001 'supplier'; FR-PUR-002 'supplier'; FR-PUR-006 'supplier'
+  Customer | customers | count 3 | direct 3 | policy 0 | FR-CRM-004 'customers'; FR-CRM-005 'customers'; FR-POS-004 'Customers'
+  Inspection | inspection | count 3 | direct 0 | policy 3 | FR-QLT-002 'Inspection'; FR-QLT-006 'inspection'; FR-RNT-004 'inspection'
+  Invoice | invoice | count 3 | direct 3 | policy 0 | FR-HD-005 'invoice'; FR-RNT-005 'Invoice'; FR-SUB-004 'Invoice'
+  Journal | journals | count 3 | direct 3 | policy 0 | BR-007 'journals'; FR-ACC-001 'journals'; FR-ACC-002 'journals'
+  Opportunity | opportunity | count 3 | direct 3 | policy 0 | FR-CRM-003 'Opportunity'; FR-CRM-005 'Opportunity'; FR-CRM-006 'opportunity'
+  Project | project | count 3 | direct 3 | policy 0 | FR-PRJ-002 'project'; FR-PRJ-004 'project'; FR-PRJ-005 'Project'
+  Receipt | receipts | count 3 | direct 0 | policy 3 | FR-PUR-004 'receipts'; FR-PUR-005 'receipts'; FR-PUR-006 'receipts'
+  Subscription | subscription | count 3 | direct 3 | policy 0 | FR-SUB-001 'Subscription'; FR-SUB-002 'subscription'; FR-SUB-006 'Subscription'
+  Team | team | count 3 | direct 3 | policy 0 | FR-CRM-001 'team'; FR-CRM-006 'team'; FR-MNT-001 'team'
+  Team | teams | count 3 | direct 3 | policy 0 | FR-HD-002 'teams'; FR-STD-005 'teams'; FR-SUB-006 'teams'
+  Article | articles | count 2 | direct 0 | policy 2 | FR-DOC-004 'articles'; FR-DOC-005 'articles'
+  Contact | contact | count 2 | direct 2 | policy 0 | FR-CRM-001 'contact'; FR-HR-001 'contact'
+  Contract | contract | count 2 | direct 2 | policy 0 | FR-PAY-002 'contract'; FR-SUB-001 'contract'
+  Contract | contracts | count 2 | direct 2 | policy 0 | BR-010 'Contracts'; FR-HR-002 'contracts'
+  Corrective action | corrective action | count 2 | direct 2 | policy 0 | BR-016 'corrective action'; FR-QLT-004 'Corrective action'
+  Document | documents | count 2 | direct 0 | policy 2 | FR-DOC-001 'documents'; FR-DOC-002 'Documents'
+  Journal | journal | count 2 | direct 2 | policy 0 | FR-ACC-003 'journal'; FR-ACC-004 'journal'
+  Lot/serial | lot | count 2 | direct 0 | policy 2 | FR-QLT-002 'lot'; FR-QLT-006 'lot'
+  Lot/serial | lot/serial | count 2 | direct 2 | policy 0 | FR-INV-002 'lot/serial'; FR-INV-005 'lot/serial'
+  Maintenance request | requests | count 2 | direct 0 | policy 2 | FR-MNT-004 'requests'; FR-MNT-006 'requests'
+  Milestone | milestones | count 2 | direct 2 | policy 0 | FR-PRJ-003 'Milestones'; FR-PRJ-005 'milestones'
+  Opportunity | opportunities | count 2 | direct 2 | policy 0 | FR-CRM-002 'opportunities'; FR-CRM-004 'opportunities'
+  POS order | order | count 2 | direct 0 | policy 2 | FR-POS-002 'Order'; FR-POS-003 'order'
+  POS session | session | count 2 | direct 0 | policy 2 | FR-POS-005 'Session'; FR-POS-006 'session'
+  Payment | payment | count 2 | direct 0 | policy 2 | FR-ACC-005 'payment'; FR-POS-005 'payment'
+  Payment term | payment terms | count 2 | direct 2 | policy 0 | FR-ACC-001 'payment terms'; FR-PUR-001 'payment terms'
+  Quotation | quotations | count 2 | direct 2 | policy 0 | FR-SAL-001 'quotations'; FR-SAL-003 'quotations'
+  Refund | refund | count 2 | direct 2 | policy 0 | FR-SAL-006 'refund'; FR-SUB-005 'refund'
+  Refund | refunds | count 2 | direct 2 | policy 0 | FR-POS-004 'refunds'; FR-RNT-005 'refunds'
+  Routing | routing | count 2 | direct 2 | policy 0 | FR-HD-002 'routing'; FR-MFG-002 'routing'
+  Subscription plan | plan | count 2 | direct 0 | policy 2 | FR-SUB-001 'plan'; FR-SUB-004 'Plan'
+  Supplier bill | bills | count 2 | direct 0 | policy 2 | FR-ACC-004 'bills'; FR-PUR-006 'bills'
+  Supplier bill | supplier bills | count 2 | direct 2 | policy 0 | FR-ACC-002 'supplier bills'; FR-PUR-005 'supplier bills'
+  Task | task | count 2 | direct 2 | policy 0 | FR-PRJ-004 'task'; FR-PRJ-005 'task'
+  Task | tasks | count 2 | direct 2 | policy 0 | FR-CRM-004 'tasks'; FR-PRJ-002 'tasks'
+  Ticket | ticket | count 2 | direct 2 | policy 0 | FR-HD-001 'Ticket'; FR-HD-004 'ticket'
+  Warehouse | warehouse | count 2 | direct 2 | policy 0 | FR-MFG-003 'warehouse'; FR-SAL-005 'warehouse'
+  Activity | activities | count 1 | direct 0 | policy 1 | FR-CRM-004 'Activities'
+  Activity | activity | count 1 | direct 0 | policy 1 | FR-CRM-003 'activity'
+  Adjustment | adjustments | count 1 | direct 0 | policy 1 | FR-INV-006 'adjustments'
+  Alert | alert | count 1 | direct 0 | policy 1 | FR-QLT-003 'alert'
+  Alert | alerts | count 1 | direct 0 | policy 1 | FR-QLT-005 'alerts'
+  Attachment | attachment | count 1 | direct 1 | policy 0 | BR-014 'Attachment'
+  Automated action | automated actions | count 1 | direct 1 | policy 0 | FR-STD-003 'automated actions'
+  BoM | bill of materials | count 1 | direct 1 | policy 0 | FR-MFG-001 'Bill of materials'
+  BoM | bom | count 1 | direct 1 | policy 0 | FR-MFG-002 'BoM'
+  Cart | cart | count 1 | direct 1 | policy 0 | FR-WEB-003 'Cart'
+  Cash movement | cash movement | count 1 | direct 1 | policy 0 | FR-ACC-004 'Cash movement'
+  Chart of accounts | chart of accounts | count 1 | direct 1 | policy 0 | FR-ACC-001 'chart of accounts'
+  Contact | contacts | count 1 | direct 1 | policy 0 | FR-PUR-001 'contacts'
+  Credit note | credit notes | count 1 | direct 1 | policy 0 | FR-SAL-006 'credit notes'
+  Custom field | custom fields | count 1 | direct 1 | policy 0 | FR-STD-002 'custom fields'
+  Damage charge | damage charges | count 1 | direct 1 | policy 0 | FR-RNT-005 'damage charges'
+  Department | department | count 1 | direct 1 | policy 0 | FR-HR-001 'department'
+  Deposit | deposit | count 1 | direct 1 | policy 0 | FR-RNT-003 'deposit'
+  Deposit | deposits | count 1 | direct 1 | policy 0 | FR-RNT-005 'deposits'
+  Inspection | inspections | count 1 | direct 0 | policy 1 | FR-QLT-005 'inspections'
+  Lead | lead | count 1 | direct 1 | policy 0 | FR-CRM-001 'Lead'
+  Lead | leads | count 1 | direct 1 | policy 0 | FR-CRM-004 'leads'
+  Location | location | count 1 | direct 1 | policy 0 | FR-MNT-001 'location'
+  Location | locations | count 1 | direct 1 | policy 0 | FR-INV-003 'locations'
+  Maintenance request | maintenance requests | count 1 | direct 1 | policy 0 | FR-MNT-005 'maintenance requests'
+  Maintenance request | request | count 1 | direct 0 | policy 1 | FR-MNT-002 'request'
+  Manufacturing order | manufacturing order | count 1 | direct 1 | policy 0 | FR-MFG-002 'Manufacturing order'
+  Message | messages | count 1 | direct 0 | policy 1 | FR-HD-004 'messages'
+  Nonconformance | nonconformance | count 1 | direct 1 | policy 0 | FR-QLT-003 'Nonconformance'
+  Online order | online orders | count 1 | direct 1 | policy 0 | FR-WEB-005 'online orders'
+  Order line | order lines | count 1 | direct 1 | policy 0 | FR-SAL-006 'order lines'
+  POS order | pos orders | count 1 | direct 1 | policy 0 | FR-POS-006 'POS orders'
+  POS receipt | receipt | count 1 | direct 0 | policy 1 | FR-POS-003 'receipt'
+  POS receipt | receipts | count 1 | direct 0 | policy 1 | FR-POS-004 'receipts'
+  POS session | sessions | count 1 | direct 0 | policy 1 | FR-POS-001 'Sessions'
+  Payslip | payslips | count 1 | direct 1 | policy 0 | FR-PAY-002 'payslips'
+  Picking | picking | count 1 | direct 1 | policy 0 | FR-INV-004 'picking'
+  Price list | price lists | count 1 | direct 1 | policy 0 | FR-SAL-002 'price lists'
+  Product | finished product | count 1 | direct 1 | policy 0 | FR-MFG-001 'finished product'
+  Project | projects | count 1 | direct 1 | policy 0 | FR-PRJ-001 'projects'
+  Purchase order | purchase order | count 1 | direct 1 | policy 0 | FR-PUR-002 'Purchase order'
+  Purchase order | purchase orders | count 1 | direct 1 | policy 0 | FR-PUR-003 'purchase orders'
+  Quality plan | quality plan | count 1 | direct 1 | policy 0 | FR-QLT-001 'Quality plan'
+  Quotation | quotation | count 1 | direct 1 | policy 0 | FR-CRM-005 'quotation'
+  Receipt | receipt | count 1 | direct 0 | policy 1 | FR-PUR-002 'receipt'
+  Recurring line | recurring lines | count 1 | direct 1 | policy 0 | FR-SUB-001 'recurring lines'
+  Release | release | count 1 | direct 0 | policy 1 | FR-STD-004 'release'
+  Rental order | rental order | count 1 | direct 1 | policy 0 | FR-RNT-001 'Rental order'
+  Rental order | rental orders | count 1 | direct 1 | policy 0 | FR-RNT-006 'rental orders'
+  Revision | revisions | count 1 | direct 1 | policy 0 | FR-DOC-003 'revisions'
+  Route | routes | count 1 | direct 0 | policy 1 | FR-INV-001 'routes'
+  Salary structure | salary structure | count 1 | direct 1 | policy 0 | FR-PAY-002 'salary structure'
+  Scrap | scrap | count 1 | direct 0 | policy 1 | FR-MFG-005 'scrap'
+  Spare part | spare parts | count 1 | direct 1 | policy 0 | FR-MNT-005 'spare parts'
+  Subscription | subscriptions | count 1 | direct 1 | policy 0 | BR-010 'subscriptions'
+  Supplier | suppliers | count 1 | direct 1 | policy 0 | FR-PUR-001 'suppliers'
+  Tag | tags | count 1 | direct 0 | policy 1 | FR-DOC-001 'tags'
+  Ticket category | category | count 1 | direct 0 | policy 1 | FR-HD-001 'category'
+  View | views | count 1 | direct 0 | policy 1 | FR-STD-002 'views'
+  Website page | pages | count 1 | direct 0 | policy 1 | FR-WEB-001 'pages'
+  Workspace | workspace | count 1 | direct 1 | policy 0 | FR-DOC-002 'workspace'
+
+Example BusinessObject description with chapter, singular wording and modules:
+BusinessObject Automated action is a business record type listed in SRS chapter 21 (Studio and Configuration Governance). It appears in 1 requirement, for example FR-STD-003. It is involved in modules Studio.
